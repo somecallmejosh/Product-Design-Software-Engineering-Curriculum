@@ -1,12 +1,22 @@
-# Product-Design-Software-Engineering-Curriculum
+# Product Design Engineering: A Self-Paced Learning Path
 
-I haven't come across any sort of curriculum focused on the "Product Design (software) Engineer" role. I decided to curate some resources that anyone could follow in their quest to become a more skilled product design engineer, again, of the software variety. Here are two separate paths, free and paid, that contain books, online courses, articles, and other resources.
+I couldn't find a learning path built for the product design engineer role in software. This is a collection of books, online courses, articles, and other resources for teaching yourself that role. It comes in two versions: one that uses only free resources and one that mixes in paid resources where they are worth the cost.
 
-## Free resources for a product design engineering curriculum
+## Using this guide
+
+- **Go at your own pace.** There are no deadlines, terms, or grades. Some people will move through a stage in a few months. Others will spend a year or more on it.
+- **Work through the stages in order, loosely.** The four stages build on each other. Foundations come first, then craft, then systems, then practice. You can skip topics you already know or revisit earlier ones at any time.
+- **Pick one resource per topic.** Most topics list several options. One is usually enough. Use the others as references or second explanations.
+- **Build things as you go.** Apply each topic to a project of your own, and finish small projects before starting large ones.
+- **Keep the ongoing practices going throughout.** Design critique and code review are habits to build alongside every stage.
+- **Treat the deep dives as optional.** They cover computer science topics that are useful but not required for the role.
+- **Mix the two paths.** The free and paid paths cover the same topics. Swap in a paid resource for any topic where you want more depth or structure.
+
+## Free learning path
 
 Every resource in this list is free to read or free to audit. Notes flag the exceptions and limits.
 
-### Year 1: Foundations
+### Stage 1: Foundations
 
 #### Programming in TypeScript, then one lower-level language
 
@@ -38,7 +48,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/): Microsoft's style and terminology guide for apps, websites, and other communication.
 - [Google developer documentation style guide](https://developers.google.com/style): Google's editorial guidelines for clear, consistent technical documentation.
 
-### Year 2: Craft
+### Stage 2: Craft
 
 #### Accessibility: semantic HTML, assistive technology, and WCAG
 
@@ -77,7 +87,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [When to Use Which User-Experience Research Methods (Nielsen Norman Group)](https://nngroup.com/articles/which-ux-research-methods/): a map of 20 research methods and when each one fits.
 - [GOV.UK Service Manual: User research](https://www.gov.uk/service-manual/user-research): guidance on planning research, running sessions, and sharing findings.
 
-### Year 3: Systems
+### Stage 3: Systems
 
 #### Design systems: tokens, component API design, versioning, and governance
 
@@ -117,15 +127,15 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [HAX Toolkit (Microsoft)](https://www.microsoft.com/en-us/haxtoolkit/about/): 18 guidelines for human-AI interaction, with design patterns and a workbook.
 - [Anthropic Academy](https://anthropic.skilljar.com/): free courses on building with Claude, including the API and Model Context Protocol.
 
-#### A required internship or co-op
+#### Real-world experience: internships and mentored open source
 
 - [Google Summer of Code](https://summerofcode.withgoogle.com/): a mentored open source programming project that runs 12 weeks or longer.
 - [Outreachy](https://www.outreachy.org/): paid remote open source internships for people who face under-representation or bias in tech.
 - [Summer 2027 tech internships (SimplifyJobs and Pitt CSC)](https://github.com/SimplifyJobs/Summer2027-Internships/activity): a public list of internship postings, updated daily. The link opens the repository's activity page.
 
-### Year 4: Practice
+### Stage 4: Practice
 
-#### A year-long capstone with real users, shipped and then maintained
+#### A long-running project with real users, shipped and then maintained
 
 - [Full Stack Open (University of Helsinki)](https://fullstackopen.com/en/about/): a free course on React, Node.js, testing, TypeScript, continuous integration, and containers.
 - [The Twelve-Factor App](https://12factor.net/): twelve principles for building and operating software-as-a-service apps.
@@ -149,7 +159,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/): Malte Ubl's article on recording decisions and trade-offs in a design doc.
 - [Architectural Decision Records](https://adr.github.io): templates and practices for recording one decision with its rationale and consequences.
 
-### Every semester
+### Ongoing practice
 
 #### Design critique
 
@@ -162,7 +172,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [Conventional Comments](https://conventionalcomments.org/): a standard format for labeling review comments, such as suggestion, issue, and question.
 - [thoughtbot code review guide](https://github.com/thoughtbot/guides/blob/master/code-review/README.md): a short guide for reviewing code and having your code reviewed.
 
-### Electives
+### Optional deep dives
 
 #### Compilers, operating systems internals, and discrete math
 
@@ -170,19 +180,19 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/): a textbook on virtualization, concurrency, and persistence. The chapter PDFs are free.
 - [MIT OpenCourseWare 6.042J Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/?hl=en-US): a discrete math course with video lectures and problem sets.
 
-## Paid resources curriculum
+## Paid learning path
 
-### Year 1: Foundations
+### Stage 1: Foundations
 
 - **Programming in TypeScript, then one lower-level language**
   - TypeScript: [The TypeScript Handbook](https://typescriptlang.org/docs/handbook/intro). Free.
   - Lower-level language: [CS50x (Harvard)](https://cs50.harvard.edu/x/). Free.
 - **HTML, CSS, and the web platform, taught as engineering:** [CSS for JavaScript Developers (Josh W. Comeau)](https://css-for-js.dev/). $399.
-- **Visual design: typography, layout, color, and hierarchy:** [Refactoring UI (Adam Wathan and Steve Schoger)](https://www.refactoringui.com/). $149 or $249, depending on which price read is right.
+- **Visual design: typography, layout, color, and hierarchy:** [Refactoring UI (Adam Wathan and Steve Schoger)](https://www.refactoringui.com/). $149 or $249, depending on the package.
 - **Sketching and prototyping, from paper to code:** [Figma Learn Design: Getting started in design](https://figma.com/resource-library/getting-started-in-design/). Free.
 - **Technical and interface writing:** [Google technical writing courses](https://developers.google.com/tech-writing). Free.
 
-### Year 2: Craft
+### Stage 2: Craft
 
 - **Accessibility: semantic HTML, assistive technology, and WCAG:** [Practical Accessibility (Sara Soueidan)](https://practical-accessibility.today/). $399.
 - **Interaction design, perception, and cognition:** [Interaction Design Specialization (UC San Diego, Coursera)](https://www.coursera.org/specializations/interaction-design). Free to audit.
@@ -194,7 +204,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
   - API design: [Best practices for RESTful web API design (Microsoft)](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design). Free.
 - **User research methods:** [Just Enough Research, 2024 edition (Erika Hall)](https://www.mulebooks.com/just-enough-research). $24.
 
-### Year 3: Systems
+### Stage 3: Systems
 
 - **Design systems: tokens, component API design, versioning, and governance:** [Design Systems for Developers (Storybook)](https://storybook.js.org/tutorials/design-systems-for-developers/). Free.
 - **Testing, performance, and observability**
@@ -207,21 +217,21 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - **Building with AI tools and designing AI interfaces**
   - Building with AI tools: [Anthropic Academy](https://anthropic.skilljar.com/). Free.
   - Designing AI interfaces: [People + AI Guidebook (Google PAIR)](https://pair.withgoogle.com/guidebook). Free.
-- **A required internship or co-op:** [Google Summer of Code](https://summerofcode.withgoogle.com/). Free to apply.
+- **Real-world experience: internships and mentored open source:** [Google Summer of Code](https://summerofcode.withgoogle.com/). Free to apply.
 
-### Year 4: Practice
+### Stage 4: Practice
 
-- **A year-long capstone with real users, shipped and then maintained:** [Full Stack Open (University of Helsinki)](https://fullstackopen.com/en/about/). Free.
+- **A long-running project with real users, shipped and then maintained:** [Full Stack Open (University of Helsinki)](https://fullstackopen.com/en/about/). Free.
 - **Work in a large legacy codebase:** [Working Effectively with Legacy Code (Michael Feathers)](https://www.informit.com/store/working-effectively-with-legacy-code-9780131177055). $64.99.
 - **Ethics, privacy, and deceptive patterns:** [Deceptive Patterns](https://deceptive.design/about-us). Free.
 - **Presenting and defending decisions to non-technical stakeholders:** [Articulating Design Decisions, 2nd edition (Tom Greever)](https://www.barnesandnoble.com/w/articulating-design-decisions/tom-greever/1120974963). $49.99.
 
-### Every semester
+### Ongoing practice
 
 - **Design critique:** [Discussing Design (Adam Connor and Aaron Irizarry)](https://bookshop.org/p/books/discussing-design-improving-communication-and-collaboration-through-critique-adam-connor/8126855). $34.99.
 - **Code review:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/). Free.
 
-### Electives
+### Optional deep dives
 
 - **Compilers:** [Crafting Interpreters (Robert Nystrom)](https://craftinginterpreters.com). Free to read online.
 - **Operating systems internals:** [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/). Free.
