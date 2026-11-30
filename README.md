@@ -168,3 +168,61 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 - [Crafting Interpreters (Robert Nystrom)](https://craftinginterpreters.com): a book on building a scripting language. The whole book is free to read online.
 - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/): a textbook on virtualization, concurrency, and persistence. The chapter PDFs are free.
 - [MIT OpenCourseWare 6.042J Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/?hl=en-US): a discrete math course with video lectures and problem sets.
+
+# Paid resources curriculum
+
+## Year 1: Foundations
+
+- **Programming in TypeScript, then one lower-level language**
+  - TypeScript: [The TypeScript Handbook](https://typescriptlang.org/docs/handbook/intro). Free.
+  - Lower-level language: [CS50x (Harvard)](https://cs50.harvard.edu/x/). Free.
+- **HTML, CSS, and the web platform, taught as engineering:** [CSS for JavaScript Developers (Josh W. Comeau)](https://css-for-js.dev/). $399.
+- **Visual design: typography, layout, color, and hierarchy:** [Refactoring UI (Adam Wathan and Steve Schoger)](https://www.refactoringui.com/). $149 or $249, depending on which price read is right.
+- **Sketching and prototyping, from paper to code:** [Figma Learn Design: Getting started in design](https://figma.com/resource-library/getting-started-in-design/). Free.
+- **Technical and interface writing:** [Google technical writing courses](https://developers.google.com/tech-writing). Free.
+
+## Year 2: Craft
+
+- **Accessibility: semantic HTML, assistive technology, and WCAG:** [Practical Accessibility (Sara Soueidan)](https://practical-accessibility.today/). $399.
+- **Interaction design, perception, and cognition:** [Interaction Design Specialization (UC San Diego, Coursera)](https://www.coursera.org/specializations/interaction-design). Free to audit.
+- **Component architecture and state management:** [React: Learn](https://react.dev/learn). Free.
+- **Data structures and algorithms, in one applied course:** [Algorithms, Part I (Princeton, Coursera)](https://www.coursera.org/learn/algorithms-part1). Free.
+- **Databases, HTTP, and API design**
+  - Databases: [CS50's Introduction to Databases with SQL (Harvard)](https://cs50.harvard.edu/sql). Free.
+  - HTTP: [Overview of HTTP (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview). Free.
+  - API design: [Best practices for RESTful web API design (Microsoft)](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design). Free.
+- **User research methods:** [Just Enough Research, 2024 edition (Erika Hall)](https://www.mulebooks.com/just-enough-research). $24.
+
+## Year 3: Systems
+
+- **Design systems: tokens, component API design, versioning, and governance:** [Design Systems for Developers (Storybook)](https://storybook.js.org/tutorials/design-systems-for-developers/). Free.
+- **Testing, performance, and observability**
+  - Testing: [web.dev Learn Testing](https://web.dev/learn/testing/welcome). Free.
+  - Performance: [web.dev Learn Performance](https://web.dev/learn/performance). Free.
+  - Observability: [Getting Started with OpenTelemetry (Linux Foundation, LFS148)](https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/). Free.
+- **Motion design:** [Whimsical Animations (Josh W. Comeau)](https://whimsy.joshwcomeau.com/). $299.
+- **Product thinking: metrics, prioritization, and business models:** [Inspired, 2nd edition (Marty Cagan)](https://porchlightbooks.com/products/inspired-marty-cagan-9781119387503). $32.
+- **Statistics for experimentation:** [Trustworthy Online Controlled Experiments (Kohavi, Tang, and Xu)](https://bookshop.org/p/books/trustworthy-online-controlled-experiments-a-practical-guide-to-a-b-testing-diane-tang/de8c7e4e10b6a1b0). $49.50.
+- **Building with AI tools and designing AI interfaces**
+  - Building with AI tools: [Anthropic Academy](https://anthropic.skilljar.com/). Free.
+  - Designing AI interfaces: [People + AI Guidebook (Google PAIR)](https://pair.withgoogle.com/guidebook). Free.
+- **A required internship or co-op:** [Google Summer of Code](https://summerofcode.withgoogle.com/). Free to apply.
+
+## Year 4: Practice
+
+- **A year-long capstone with real users, shipped and then maintained:** [Full Stack Open (University of Helsinki)](https://fullstackopen.com/en/about/). Free.
+- **Work in a large legacy codebase:** [Working Effectively with Legacy Code (Michael Feathers)](https://www.informit.com/store/working-effectively-with-legacy-code-9780131177055). $64.99.
+- **Ethics, privacy, and deceptive patterns:** [Deceptive Patterns](https://deceptive.design/about-us). Free.
+- **Presenting and defending decisions to non-technical stakeholders:** [Articulating Design Decisions, 2nd edition (Tom Greever)](https://www.barnesandnoble.com/w/articulating-design-decisions/tom-greever/1120974963). $49.99.
+
+## Every semester
+
+- **Design critique:** [Discussing Design (Adam Connor and Aaron Irizarry)](https://bookshop.org/p/books/discussing-design-improving-communication-and-collaboration-through-critique-adam-connor/8126855). $34.99.
+- **Code review:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/). Free.
+
+## Electives
+
+- **Compilers:** [Crafting Interpreters (Robert Nystrom)](https://craftinginterpreters.com). Free to read online.
+- **Operating systems internals:** [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/). Free.
+- **Discrete math:** [MIT OpenCourseWare 6.042J Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/?hl=en-US). Free.
+
