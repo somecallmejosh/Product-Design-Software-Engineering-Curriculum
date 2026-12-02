@@ -6,7 +6,7 @@ I couldn't find a learning path built for the product design engineer role in so
 
 - **Go at your own pace.** There are no deadlines, terms, or grades. Some people will move through a stage in a few months. Others will spend a year or more on it.
 - **Work through the stages in order, loosely.** The four stages build on each other. Foundations come first, then craft, then systems, then practice. You can skip topics you already know or revisit earlier ones at any time.
-- **Pick one resource per topic.** Most topics list several options. One is usually enough. Use the others as references or second explanations.
+- **Pick one resource per topic.** Most topics list several options. One is enough. Use the others as references or second explanations.
 - **Build things as you go.** Apply each topic to a project of your own, and finish small projects before starting large ones.
 - **Keep the ongoing practices going throughout.** Design critique and code review are habits to build alongside every stage.
 - **Treat the deep dives as optional.** They cover computer science topics that are useful but not required for the role.
@@ -92,7 +92,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 #### Design systems: tokens, component API design, versioning, and governance
 
 - [Atomic Design (Brad Frost)](https://atomicdesign.bradfrost.com/): a book on building interface systems from small parts. The full text is readable online.
-- [Design Systems for Developers (Storybook)](https://storybook.js.org/tutorials/design-systems-for-developers/): a nine-chapter tutorial on building, testing, documenting, and distributing a design system.
+- [GOV.UK Design System: Community](https://design-system.service.gov.uk/community/): how a large public design system takes proposals, judges new components against contribution criteria, and runs its roadmap. A working example of governance.
 - [Design Tokens Community Group](https://www.designtokens.org/): the home of the design tokens specification. The first stable version is 2025.10.
 - [Semantic Versioning 2.0.0](https://semver.org/): the versioning specification.
 
@@ -117,7 +117,6 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 
 #### Statistics for experimentation
 
-- [OpenIntro Statistics](https://www.openintro.org/book/os/): an introductory textbook covering probability, distributions, inference, and regression. The PDF is free.
 - [How Not To Run an A/B Test (Evan Miller)](https://www.evanmiller.org/how-not-to-run-an-ab-test.html): an article on why stopping a test early inflates false positives.
 - [Statistics and Probability (Khan Academy)](https://www.khanacademy.org/science/statistics-probability): Khan Academy's statistics course.
 
@@ -170,7 +169,7 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 
 - [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/): Google's documentation of its code review process, with guides for reviewers and authors.
 - [Conventional Comments](https://conventionalcomments.org/): a standard format for labeling review comments, such as suggestion, issue, and question.
-- [thoughtbot code review guide](https://github.com/thoughtbot/guides/blob/master/code-review/README.md): a short guide for reviewing code and having your code reviewed.
+- [thoughtbot code review guide](https://github.com/thoughtbot/guides/blob/main/code-review/README.md): a short guide for reviewing code and having your code reviewed.
 
 ### Optional deep dives
 
@@ -206,14 +205,14 @@ Every resource in this list is free to read or free to audit. Notes flag the exc
 
 ### Stage 3: Systems
 
-- **Design systems: tokens, component API design, versioning, and governance:** [Design Systems for Developers (Storybook)](https://storybook.js.org/tutorials/design-systems-for-developers/). Free.
+- **Design systems: tokens, component API design, versioning, and governance:** [Atomic Design (Brad Frost)](https://atomicdesign.bradfrost.com/). Free to read online.
 - **Testing, performance, and observability**
   - Testing: [web.dev Learn Testing](https://web.dev/learn/testing/welcome). Free.
   - Performance: [web.dev Learn Performance](https://web.dev/learn/performance). Free.
   - Observability: [Getting Started with OpenTelemetry (Linux Foundation, LFS148)](https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/). Free.
 - **Motion design:** [Whimsical Animations (Josh W. Comeau)](https://whimsy.joshwcomeau.com/). $299.
 - **Product thinking: metrics, prioritization, and business models:** [Inspired, 2nd edition (Marty Cagan)](https://porchlightbooks.com/products/inspired-marty-cagan-9781119387503). $32.
-- **Statistics for experimentation:** [Trustworthy Online Controlled Experiments (Kohavi, Tang, and Xu)](https://bookshop.org/p/books/trustworthy-online-controlled-experiments-a-practical-guide-to-a-b-testing-diane-tang/de8c7e4e10b6a1b0). $49.50.
+- **Statistics for experimentation:** [Trustworthy Online Controlled Experiments (Kohavi, Tang, and Xu)](https://bookshop.org/p/books/trustworthy-online-controlled-experiments-a-practical-guide-to-a-b-testing-diane-tang/de8c7e4e10b6a1b0?ean=9781108724265). $49.50.
 - **Building with AI tools and designing AI interfaces**
   - Building with AI tools: [Anthropic Academy](https://anthropic.skilljar.com/). Free.
   - Designing AI interfaces: [People + AI Guidebook (Google PAIR)](https://pair.withgoogle.com/guidebook). Free.
